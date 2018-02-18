@@ -1,0 +1,1 @@
+como gerenciar X
